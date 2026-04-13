@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 4</title>
+
+<style>
+body {
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 15px;
+    background: #f5f5f5;
+}
+
+.banner {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background: linear-gradient(to right, #d9a7a7, #4a6cb3);
+    border-radius: 8px;
+}
+
+.logo {
+    height: 70px;
+}
+
+.title {
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.chapter-bar {
+    display: flex;
+    justify-content: center;
+    background: #d79a8f;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.chapter-bar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+.row {
+    display: flex;
+    gap: 25px; 
+    margin: 25px 0;
+}
+
+.slider {
+    position: relative;
+    width: 50%;
+}
+
+.slider img {
+    width: 100%;
+    aspect-ratio: 16/9;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.slider button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0,0,0,0.5);
+    border: none;
+    color: white;
+    padding: 6px 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.prev { left: 10px; }
+.next { right: 10px; }
+
+.right {
+    width: 50%;
+    background: linear-gradient(to right, #d79a8f, #5b6fb8);
+    color: white;
+    border-radius: 10px;
+    padding: 25px;
+    display: flex;
+    align-items: flex-start;
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+@media (max-width: 768px) {
+    .row {
+        flex-direction: column;
+    }
+
+    .slider, .right {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="banner">
+    <img src="Hong Kong Edutrip Logo.png" class="logo">
+    <div class="title">Our Unforgettable Trip to Hong Kong</div>
+</div>
+
+<div class="chapter-bar">
+    <a href="index.html">CHAPTER 1</a> |
+    <a href="chapter2.html">CHAPTER 2</a> |
+    <a href="chapter3.html">CHAPTER 3</a> |
+    <a href="chapter4.html">CHAPTER 4</a> |
+    <a href="chapter5.html">CHAPTER 5</a>
+</div>
+
+<!-- HKBU -->
+<div class="row">
+    <div class="slider">
+        <button class="prev" onclick="changeSlide(0,-1)">❮</button>
+        <img id="slider0" src="hkbu1.jpeg">
+        <button class="next" onclick="changeSlide(0,1)">❯</button>
+    </div>
+    <div class="right">
+        Our experience at HKBU highlighted a welcoming and student-centered environment with a strong creative atmosphere. The campus was relatively compact, making it easy to navigate while still feeling vibrant and active. We noticed a clear emphasis on communication, media, and the arts, which shaped the overall campus culture. The facilities were modern and well-maintained, supporting both academic and extracurricular activities. Students appeared engaged and collaborative, contributing to a lively learning environment. We also appreciated the balance between academic focus and personal development opportunities. Overall, HKBU felt supportive, creative, and community-oriented.
+    </div>
+</div>
+
+<!-- HKU -->
+<div class="row">
+    <div class="slider">
+        <button class="prev" onclick="changeSlide(1,-1)">❮</button>
+        <img id="slider1" src="hku1.jpeg">
+        <button class="next" onclick="changeSlide(1,1)">❯</button>
+    </div>
+    <div class="right">
+        Visiting HKU gave us a strong impression of prestige and academic excellence. The campus combines historic architecture with modern buildings, creating a unique and inspiring setting. We observed a highly diverse and international student body, contributing to a global academic atmosphere. The facilities were advanced and well-equipped, reflecting the university’s strong reputation. The environment felt intellectually stimulating and competitive. We also noticed a strong emphasis on research and innovation. HKU stood out as a leading institution with a dynamic and globally connected culture.
+    </div>
+</div>
+
+<!-- CityU -->
+<div class="row">
+    <div class="slider">
+        <button class="prev" onclick="changeSlide(2,-1)">❮</button>
+        <img id="slider2" src="cityu1.jpeg">
+        <button class="next" onclick="changeSlide(2,1)">❯</button>
+    </div>
+    <div class="right">
+        CityU impressed us with its modern infrastructure and strong connection to the urban environment. Located in a central area, the campus reflected the fast-paced energy of Hong Kong. The facilities were sleek and technology-driven, supporting innovative learning methods. We noticed a strong emphasis on industry connections and practical application of knowledge. The student environment felt dynamic and career-oriented. There was also a clear focus on preparing students for global opportunities. CityU stood out as a university that blends academic learning with real-world relevance.
+    </div>
+</div>
+
+<!-- HKUST -->
+<div class="row">
+    <div class="slider">
+        <button class="prev" onclick="changeSlide(3,-1)">❮</button>
+        <img id="slider3" src="hkust1.jpeg">
+        <button class="next" onclick="changeSlide(3,1)">❯</button>
+    </div>
+    <div class="right">
+        HKUST offered one of the most visually stunning campuses we visited, with breathtaking views overlooking the sea. The environment felt highly innovative, particularly in science, technology, and business disciplines. The facilities were modern, spacious, and designed to support advanced learning. However, the hilly terrain made the campus physically demanding to navigate. We sensed a highly driven and ambitious student culture throughout our visit. There was also a strong focus on research and global competitiveness. Overall, HKUST appeared ideal for students seeking a rigorous and forward-thinking academic experience.
+    </div>
+</div>
+
+<!-- PolyU -->
+<div class="row">
+    <div class="slider">
+        <button class="prev" onclick="changeSlide(4,-1)">❮</button>
+        <img id="slider4" src="polyu1.jpeg">
+        <button class="next" onclick="changeSlide(4,1)">❯</button>
+    </div>
+    <div class="right">
+        Our visit to PolyU highlighted its strong focus on applied learning and professional development. The campus featured distinctive architecture and well-equipped, specialized facilities. We observed an emphasis on hands-on experience and industry collaboration. The learning environment felt structured and aligned with career readiness. Students seemed focused on gaining practical skills that are directly applicable in the workforce. We also noticed strong support for internships and experiential learning. Overall, PolyU stood out as an institution that prioritizes employability and real-world skills.
+    </div>
+</div>
+
+<!-- CUHK -->
+<div class="row">
+    <div class="slider">
+        <button class="prev" onclick="changeSlide(5,-1)">❮</button>
+        <img id="slider5" src="cuhk1.jpeg">
+        <button class="next" onclick="changeSlide(5,1)">❯</button>
+    </div>
+    <div class="right">
+        CUHK offered a peaceful and spacious campus surrounded by greenery, creating a calm academic environment. The setting felt ideal for focused study and reflection. We noticed a strong sense of community through its college system, which adds a unique dimension to student life. The university balances traditional values with modern education effectively. The facilities were comprehensive, supporting both academic and residential life. Students appeared relaxed yet academically motivated. CUHK provided a holistic environment that supports both intellectual and personal development.
+    </div>
+</div>
+
+<!-- CUHK SZ -->
+<div class="row">
+    <div class="slider">
+        <button class="prev" onclick="changeSlide(6,-1)">❮</button>
+        <img id="slider6" src="cuhksz1.jpeg">
+        <button class="next" onclick="changeSlide(6,1)">❯</button>
+    </div>
+    <div class="right">
+        CUHK-Shenzhen presented a modern and well-planned campus with newly developed facilities. The environment felt structured and internationally oriented, with a strong emphasis on global collaboration. We observed a diverse student body and English as the primary language of instruction. The campus design was clean, organized, and efficient. Compared to CUHK in Hong Kong, it felt more contemporary and rapidly evolving. There was also a clear focus on innovation and future readiness. Overall, it offered a fresh and globally focused academic experience.
+    </div>
+</div>
+
+<script>
+const images = [
+    ["hkbu.jpeg","layouthkbu2.jpeg"],
+    ["hku.jpeg","layouthku2.jpeg"],
+    ["cityu.jpeg","layoutcityu2.jpeg","layoutcityu3.jpeg"],
+    ["hkust.jpeg","layouthkust2.jpeg", "layouthkust3.jpeg"],
+    ["polyu.jpeg","layoutpolyu2.jpeg","layoutpolyu3.jpeg"],
+    ["cuhk.jpeg","layoutcuhk2.jpeg","layoutcuhk3.jpeg"],
+    ["cuhksz.jpeg","layoutcuhksz2.jpeg","layoutcuhksz3.jpeg"]
+];
+
+let index = [0,0,0,0,0,0,0];
+
+function changeSlide(sliderIndex, direction) {
+    index[sliderIndex] += direction;
+
+    if (index[sliderIndex] < 0)
+        index[sliderIndex] = images[sliderIndex].length - 1;
+
+    if (index[sliderIndex] >= images[sliderIndex].length)
+        index[sliderIndex] = 0;
+
+    document.getElementById("slider" + sliderIndex).src =
+        images[sliderIndex][index[sliderIndex]];
+}
+
+setInterval(() => {
+    for (let i = 0; i < images.length; i++) {
+        changeSlide(i, 1);
+    }
+}, 3000);
+</script>
+
+</body>
+</html>

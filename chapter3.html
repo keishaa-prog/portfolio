@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chapter 3 - Hong Kong Trip</title>
+
+<style>
+body {
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 15px;
+    background: #f5f5f5;
+}
+
+.banner {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background: linear-gradient(to right, #d9a7a7, #4a6cb3);
+    border-radius: 8px;
+}
+
+.logo {
+    height: 70px;
+}
+
+.title {
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.chapter-bar {
+    display: flex;
+    justify-content: center;
+    background: #d79a8f;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.chapter-bar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+.container {
+    margin-top: 10px;
+}
+.row {
+    display: grid;
+    grid-template-columns: 30% 70%;
+    gap: 12px;
+    margin-bottom: 12px;
+    align-items: stretch; /* penting biar sama tinggi */
+}
+
+.row.reverse {
+    grid-template-columns: 70% 30%;
+}
+
+.box {
+    min-height: 220px; /* fleksibel tapi tetap rapi */
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(to right, #d9a7a7, #4a6cb3);
+    padding: 20px;
+}
+.box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+}
+.box span {
+    position: relative;
+    z-index: 2;
+    color: white;
+    text-align: justify;
+    max-width: 90%;
+    line-height: 1.6;
+    font-size: 16px;
+}
+@media (max-width: 768px) {
+    .row,
+    .row.reverse {
+        grid-template-columns: 1fr;
+    }
+
+    .banner {
+        flex-direction: column;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="banner">
+    <img src="Hong Kong Edutrip Logo.png" class="logo">
+    <div class="title">Our Unforgettable Trip to Hong Kong</div>
+</div>
+
+<div class="chapter-bar">
+    <a href="index.html">CHAPTER 1</a> |
+    <a href="chapter2.html">CHAPTER 2</a> |
+    <a href="chapter3.html">CHAPTER 3</a> |
+    <a href="chapter4.html">CHAPTER 4</a> |
+    <a href="chapter5.html">CHAPTER 5</a>
+</div>
+
+<div class="container">
+
+    <div class="row">
+        <div class="box">
+            <img src="Ngong Ping Village.jpg.jpeg">
+        </div>
+        <div class="box">
+            <span>
+                At Ngong Ping Village, we felt a deep sense of calm as we slowly walked along the quiet paths surrounded by mountains. The sight of the Big Buddha standing tall made us stop and admire its beauty, while the cool breeze and light mist made everything feel peaceful and almost magical. We took our time exploring the village, enjoying the silence and the feeling of being away from the busy city.
+            </span>
+        </div>
+    </div>
+
+    <div class="row reverse">
+        <div class="box">
+            <span>
+                At Victoria Peak, we stood together, amazed by the breathtaking view of the city stretching out below us. As the sky slowly darkened, the buildings lit up one by one, creating a sea of sparkling lights. We stayed there for a while, enjoying the cool air and the peaceful moment, feeling small but grateful to witness such a beautiful scene together.
+            </span>
+        </div>
+        <div class="box">
+            <img src="Victoria Peak.jpg.jpeg">
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="box">
+            <img src="Causeway Bay.jpg.jpeg">
+        </div>
+        <div class="box">
+            <span>
+                In Causeway Bay, everything felt lively and full of energy as we walked through the crowded streets. Bright neon lights surrounded us, and the sounds of people, traffic, and music filled the air. We explored different shops, tried delicious street food, and laughed as we moved through the busy crowd, enjoying the vibrant atmosphere of the city together.
+            </span>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

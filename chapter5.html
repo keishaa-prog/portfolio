@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Hong Kong EduTrip</title>
+
+<style>
+body {
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 15px;
+    background: #f5f5f5;
+}
+
+.banner {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    background: linear-gradient(to right, #d9a7a7, #4a6cb3);
+    border-radius: 8px;
+}
+
+.logo {
+    height: 70px;
+}
+
+.title {
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+}
+
+.chapter-bar {
+    display: flex;
+    justify-content: center;
+    background: #4a6cb3;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+.chapter-bar a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    margin: 0 10px;
+}
+
+.top-menu {
+  background: #4a6cb3;
+  padding: 15px 0;
+  text-align: center;
+}
+
+.top-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.top-menu li {
+  display: inline-block;
+  margin: 0 20px;
+  color: white;
+  font-size: 18px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  font-family: Georgia, serif;
+  position: relative;
+}
+
+.top-menu li:not(:last-child)::after {
+  content: "|";
+  margin-left: 20px;
+  color: white;
+}
+
+.top-menu li:hover {
+  text-decoration: underline;
+}
+
+.top-menu .active {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.container {
+  padding: 20px;
+}
+
+.content {
+  background: #4a67b3;
+  color: white;
+  padding: 20px;
+  border-radius: 15px;
+  min-height: 300px;
+}
+
+.card {
+  background: rgba(255,255,255,0.2);
+  padding: 15px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  animation: fadeIn 0.5s ease;
+}
+
+.card p {
+  line-height: 1.6;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: none;
+  margin-top: 5px;
+}
+
+button {
+  background: white;
+  color: #4a67b3;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ddd;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(10px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+.chapter-bar {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+
+  background: #d79a8f;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.chapter-bar ul {
+  list-style: none;
+  display: inline;
+  margin: 0;
+  padding: 0;
+}
+
+.chapter-bar a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  font-family: 'Georgia', serif;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.chapter-bar a:hover {
+  opacity: 0.7;
+}
+.title-bar {
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px; 
+  margin-bottom: 15px; 
+}
+.row {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
+
+.box {
+   background: rgba(98, 109, 255, 0.6);
+  padding: 20px;
+  border-radius: 8px;
+  line-height: 1.6;
+  flex: 1;       
+  display: flex;
+  flex-direction: column;
+}
+
+.box:hover {
+  background:rgba(98, 109, 255, 0.6);
+}
+
+.text {
+  flex: 1;
+}
+
+.carousel {
+  display: flex;
+  align-items: center;
+  justify-content: center; 
+  gap: 10px;
+  margin: auto; 
+}
+
+.carousel img {
+  width: 300px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.arrow {
+  background: rgba(226,124,167,0.7);
+  padding: 10px;
+  cursor: pointer;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border: none;
+  background: rgba(255, 176, 229, 0.6);
+  color: white;
+  font-family: inherit;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 25px;
+  background: rgba(236, 160, 192, 0.8);
+  border: none;
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.comment-box {
+  margin-top: 15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="banner">
+    <img src="Hong Kong Edutrip Logo.png" class="logo">
+    <div class="title">Our Unforgettable Trip to Hong Kong</div>
+</div>
+
+<div class="chapter-bar">
+    <a href="index.html">CHAPTER 1</a> |
+    <a href="chapter2.html">CHAPTER 2</a> |
+    <a href="chapter3.html">CHAPTER 3</a> |
+    <a href="chapter4.html">CHAPTER 4</a> |
+    <a href="chapter5.html">CHAPTER 5</a>
+</div>
+
+<section class="section">
+      <div class="title-bar">Personal Reflection</div>
+  </div>
+  <div class="row">
+    <div class="box text">
+      <p>During our Hong Kong EduTrip, we gained a wide range of valuable knowledge and practical skills that extended beyond the classroom. 
+      One of the most important aspects of the trip was visiting different universities, where we were introduced to various academic 
+      environments, teaching styles, and campus facilities. This helped us better understand what university life might be like in the future 
+      and encouraged us to start thinking seriously about our academic pathways and career goals.</p><br>
+
+      <p>In addition, we developed important communication skills by interacting with university students, alumni, and even locals. 
+      These interactions allowed us to practice expressing our thoughts clearly and confidently in a different environment. 
+      We also strengthened our teamwork and collaboration skills by working together throughout the trip, whether it was navigating 
+      the city, completing tasks, or supporting one another during activities. Overall, the experience helped us grow both academically 
+      and personally.</p><br>
+
+      </p>
+    </div>
+
+    <div class="box text">
+      <p> Reflecting on this trip, it was truly a meaningful and unforgettable experience that left a lasting impact on all of us. 
+      Being in a new environment pushed us out of our comfort zones and encouraged us to become more independent and adaptable. 
+      We learned to appreciate different cultures, lifestyles, and perspectives, which broadened our understanding of the world. </p><br>
+
+      <p>Beyond the academic learning, the trip also strengthened the bonds between us as friends and classmates. 
+      Sharing these experiences together created memories that we will always cherish. In conclusion, the Hong Kong EduTrip was not 
+      only an educational journey but also a personal growth experience that inspired us to aim higher and be more open to new opportunities 
+      in the future.
+      </p><br>
+    </div>
+  </div>
+
+  <div class="title-bar">Forum & Guestbook</div>
+
+  <div class="box">
+    <input id="name" placeholder="Your Name">
+    <textarea id="comment" placeholder="Write your comment"></textarea>
+    <button onclick="addComment()">Submit</button>
+
+    <div class="comment-box" id="comments"></div>
+  </div>
+
+</section>
+
+<script>
+let images = [
+  "Photos/photo1.png",
+  "Photos/photo2.png",
+  "Photos/photo3.png",
+  "Photos/photo4.png",
+  "Photos/photo5.png"
+];
+
+let index = 0;
+
+function nextSlide() {
+  index = (index + 1) % images.length;
+  document.getElementById("carousel-img").src = images[index];
+}
+
+function prevSlide() {
+  index = (index - 1 + images.length) % images.length;
+  document.getElementById("carousel-img").src = images[index];
+}
+
+function addComment() {
+  let name = document.getElementById("name").value;
+  let comment = document.getElementById("comment").value;
+
+  if(name && comment) {
+    let div = document.createElement("div");
+    div.innerHTML = "<b>" + name + ":</b> " + comment;
+    document.getElementById("comments").appendChild(div);
+
+    document.getElementById("name").value = "";
+    document.getElementById("comment").value = "";
+  }
+}
+</script>
+
+</body>
+</html>
